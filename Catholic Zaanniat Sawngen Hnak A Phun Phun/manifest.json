@@ -1,0 +1,32 @@
+{
+  "name": "Catholic Zaanniat",
+  "short_name": "Zaanniat",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#f4f4f4",
+  "theme_color": "#1a5f7a",
+  "icons": [
+    {
+      "src": "images/icon2.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+
+"screenshots": [
+  {
+    "src": "images/screenshot1.png",
+    "sizes": "390x844",
+    "type": "image/png",
+    "form_factor": "narrow",
+    "label": "Mobile view of the application"
+  },
+  {
+    "src": "images/screenshot2.png",
+    "sizes": "1280x720",
+    "type": "image/png",
+    "form_factor": "wide",
+    "label": "Desktop view of the application"
+  }
+]
+}

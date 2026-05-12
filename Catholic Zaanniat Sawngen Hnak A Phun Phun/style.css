@@ -1,0 +1,93 @@
+@keyframes rotateEarth {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+body {
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 10px;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* This centers everything on laptop screens */
+}
+
+/* THE GOLD FRAME: Centers and limits width */
+.app-container {
+    width: 95%;
+    max-width: 450px; /* Important for Laptop look */
+    border: 5px solid #d4af37;
+    border-radius: 25px;
+    background: white;
+    padding: 20px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.main-title { color: #1a5f7a; font-size: 13px; text-align: center; margin-bottom: 5px; }
+.sub-title { color: #d4af37; font-size: 28px; font-weight: bold; margin: 10px 0; }
+
+/* Centered Rotating Earth */
+.logo-container { width: 100%; display: flex; justify-content: center; }
+.intro-logo {
+    width: 120px !important;
+    height: 120px !important;
+    border-radius: 50%;
+    border: 3px solid #1a5f7a;
+    animation: rotateEarth 20s linear infinite;
+}
+
+#main-menu {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.menu-item {
+    background-color: #1a5f7a;
+    color: white;
+    padding: 15px;
+    border-radius: 12px;
+    border: 2px solid #ffcc00;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: left;
+}
+
+/* HIDE PAGES: Fixes text appearing below */
+.page-content {
+    display: none; 
+    width: 95%;
+    max-width: 450px;
+    margin-top: 15px;
+}
+
+.prayer-box {
+    background: white;
+    padding: 20px;
+    border: 4px solid #d4af37;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.prayer-img { width: 100%; border-radius: 10px; margin: 15px 0; }
+
+.go-home-btn {
+    background: #444;
+    color: white;
+    padding: 12px;
+    width: 100%;
+    border-radius: 8px;
+    margin-top: 20px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.signature { font-style: italic; text-align: right; margin-top: 10px; color: #555; }
